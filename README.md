@@ -1,2 +1,1 @@
-# Frostify
-simple music player 
+
